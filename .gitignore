@@ -97,3 +97,8 @@ InitTestScene*.unity*
 
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+Assets/ScriptObjects/KeyConfigs.asset
+Assets/ScriptObjects/KeyConfigs.asset.meta
+
+# .DS_Store files on macOS
+.DS_Store
